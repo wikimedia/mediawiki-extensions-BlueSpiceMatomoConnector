@@ -1,0 +1,23 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-matomoconnector-extension-description": "Matomo کوں وکی نال جوڑݨ ݙیندی ہے تاں جو Matomo وچ ڈیش بورڈ بݨائے ونڄ سڳن",
+	"bs-matomoconnector-pref-bsprivacyintegration": "BlueSpicePrivacy میل",
+	"bs-matomoconnector-pref-bsprivacyintegration-help": "BlueSpicePrivacy میل چالو کرو۔ Matomo تنصیب وچ AjaxOptOut پلگ ان چالو ہووݨا چاہیدے۔ ݙیکھو docs/PrivacyIntegration.md",
+	"bs-matomoconnector-pref-siteid": "سائٹ ID",
+	"bs-matomoconnector-pref-siteid-help": "Matomo سائٹ ID۔ ایہ URL پیرامیٹر وانگوں براؤزر ایڈریس بار وچ مل سڳدی ہے جݙاں تساں Matomo وچ لاگ ان ہووو۔",
+	"bs-matomoconnector-pref-baseurl": "بنیادی URL",
+	"bs-matomoconnector-pref-baseurl-help": "Matomo تنصیب دا جڑھ URL، سائٹ ID بناں۔",
+	"bs-matomoconnector-pref-authtoken": "تصدیق ٹوکن",
+	"bs-matomoconnector-pref-authtoken-help": "Matomo Administration > Personal > Security دے HTTP API کیتے تصدیق ٹوکن",
+	"bs-matomoconnector-pref-optoutfooter": "فوٹر وچ آپٹ آؤٹ لنک ݙیکھو",
+	"bs-matomoconnector-pref-optoutfooter-help": "فوٹر وچ \"تجزیہ خدمت\" دا لنک ݙکھیندی ہے، جتھاں ورتن آلے Matomo تجزیے توں آپٹ آؤٹ کر سڳدن",
+	"bs-matomoconnector-special-optoutheading": "تجزیہ خدمت",
+	"bs-matomoconnector-special-privacynote": "<p>ساݙی ویب سائٹ Matomo ورتیندی ہے، جیڑھی ویب تجزیہ خدمت ہے۔ Matomo \"cookies\" ورتیندی ہے۔ ایہ نکیاں متن فائلاں ہِن جیڑھیاں تُہاݙے کمپیوٹر تے محفوظ تھیندیاں ہِن تے اساں تُہاݙی ویب سائٹ ورتݨ دا تجزیہ کر سڳدے ہاں۔ cookies نال بݨی ورتݨ معلومات (تُہاݙے مختصر IP پتے سمیت) ساݙے سرور کوں بھیڄی ویندی ہے تے محفوظ کیتی ویندی ہے تاں جو اساں ساݙی ویب سائٹ دی ورتݨ دا تجزیہ کر سڳوں، جیڑھا ساݙی ویب سائٹ بہتر بݨاوݨ وچ مدد کریندے۔ تُہاݙا IP پتہ ایں طریقے وچ فوراً گمنام کر ݙتا ویندے، تاں جو تساں ورتن آلے وانگوں ساݙے کیتے گمنام رہوو۔ cookies نال بݨی تُہاݙی ویب سائٹ ورتݨ بارے معلومات تریجھے فریقاں کوں کائنی ݙتی ویسی۔ تساں اپݨے ویب براؤزر دیاں متعلقہ سیٹنگاں ورت تے cookies دی ورتݨ روک سڳدے وے۔ پر ایندا مطلب ایہ تھی سڳدے جو تساں ویب سائٹ دی ساری سہولت پوری طرح کائنی ورت سڳدے۔ </p> <br /> <p>جے تساں ویب سائٹ دی تُہاݙی ورتݨ بارے ایں ڈیٹا دی محفوظی تے جانچ نال متفق کائنی، تاں تساں ایں ذخیرے توں آپٹ آؤٹ کر سڳدے وے تے ہیٹھ ماؤس کلک نال کئیں ویلے وی ورت سڳدے وے۔ ایں صورت وچ، \"opt-out cookie\" ناں دی cookie محفوظ تھیسی، جیڑھی Matomo کوں کُئی سیشن ڈیٹا محفوظ کرݨ توں روکیسی۔ مہربانی کر تے نوٹ کرو: جے تساں اپݨیاں cookies مٹا ݙیو، تاں ایہ opt-out cookie وی مٹ ویسی جیڑھی وت تُہاکوں ولا چالو کرݨی پوسی۔</p> <br /> <h3>اعتراض:</h3>",
+	"bs-matomoconnector-optout-footerlink": "تجزیہ خدمت",
+	"bs-matomoconnector-privacy-cookie-group": "Matomo",
+	"bs-matomoconnector-privacy-cookie-group-desc": "ساݙی ویب سائٹ Matomo ورتیندی ہے، جیڑھی ویب تجزیہ خدمت ہے۔ Matomo \"cookies\" ورتیندی ہے۔ ایہ نکیاں متن فائلاں ہِن جیڑھیاں تُہاݙے کمپیوٹر تے محفوظ تھیندیاں ہِن تے اساں تُہاݙی ویب سائٹ ورتݨ دا تجزیہ کر سڳدے ہاں۔ cookies نال بݨی ورتݨ معلومات (تُہاݙے مختصر IP پتے سمیت) ساݙے سرور کوں بھیڄی ویندی ہے تے محفوظ کیتی ویندی ہے تاں جو اساں ساݙی ویب سائٹ دی ورتݨ دا تجزیہ کر سڳوں، جیڑھا ساݙی ویب سائٹ بہتر بݨاوݨ وچ مدد کریندے۔ تُہاݙا IP پتہ ایں طریقے وچ فوراً گمنام کر ݙتا ویندے، تاں جو تساں ورتن آلے وانگوں ساݙے کیتے گمنام رہوو۔ cookies نال بݨی تُہاݙی ویب سائٹ ورتݨ بارے معلومات تریجھے فریقاں کوں کائنی ݙتی ویسی۔"
+}
